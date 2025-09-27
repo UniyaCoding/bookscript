@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox Teleport Script</title>
+  <style>
+    body {
+      font-family: monospace;
+      background-color: #121212;
+      color: #f1f1f1;
+      padding: 20px;
+    }
+    h1 {
+      color: #4fc3f7;
+    }
+    pre {
+      background: #1e1e1e;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    code {
+      color: #a5d6ff;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Teleport Script Roblox</h1>
+  <p>Salin dan tempel kode berikut di Roblox Studio:</p>
+  <pre><code>local prompt = script.Parent
+local level3 = workspace:FindFirstChild("Level3").PrimaryPart
+
+prompt.Triggered:Connect(function(player)
+    local char = player.Character
+
+    char:MoveTo(level3.Position)
+end)</code></pre>
+</body>
+</html>
